@@ -1,0 +1,36 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local tools, backups, and scratch files
+/.cursor/
+/.idea/
+/.dsh_out/
+/.dsh_tmp/
+/.backup_*/
+/_tmp*
+*.log
+.env
+.env.*
+
+# Local experiment data and generated figures
+/[Dd]ata/
+/*.csv
+/docs/scMAP_pipeline_flowchart.*
+/docs/make_pipeline_flowchart.py
+/_make_pipeline_flowchart.py
+/_param_search.py
+
+# Local exploratory and test workflows
+/combine.ipynb
+/combine.py
+/scMAP_cjy.ipynb
+/scMAP_group_marker_xkx.ipynb
+/scMAP_paper2.ipynb
+/scMAP_plot.ipynb
+/scMAP_test.ipynb
+/scMAP_test_plot.ipynb
